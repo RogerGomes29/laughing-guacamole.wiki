@@ -22,13 +22,19 @@ The action items that were primarily accomplished for this project and which are
 - Developed a launch file and a python script, again, leveraging work from previous projects and groups to play back the recorded rosbag file and in parallel launch the SLAM gmapping routine through the same launch file to playback the /scan and /tf topics and save the generated map to an appropriate directory.
 
 ###  Strategy for Implementation and Approach 
+##Establishing Communication with Clearpath Jackal
 
-### Contributions and Division of Work
+##URDF model for SICK 291 LIDAR
 
-### Challenges Overcomed
+##SICK Toolbox wrapper for integrating SICK LMS 291 LIDAR
 
-### Configuring the workspace and repository for running the project
-### Challenges overcomed and lesson learned
+##Autonomous Mapping Routine
 
-### Setting up the repository and workspace for configuring and running the project
+##SLAM gmapping for Map generation
+
+##Contributions and Division of Work
+
+###Challenges faced and lesson learned
+
+###Setting up the repository and workspace for configuring and running the project
 
