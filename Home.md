@@ -1,5 +1,5 @@
 # EE 5900: Introduction to Robotics
-## Project 3: Perception - Map Building
+## Project 5: Working with the Jackal
 ### Team Members
 [Roger Gomes](https://github.com/RogerGomes29) (Team Lead)  
 [Sabari Manohar](https://github.com/sManohar201)  
@@ -13,10 +13,22 @@ The code in this repository represents the work that has been accomplished as a 
  
 The action items that were primarily accomplished for this project and which are available in this repository are as listed below:
 
-- Development of a URDF model for the LMS SICK 291 LIDAR that includes an approximation for the mass for the lidar, its inertial values and also defining and integrating the laser mount on which the LIDAR is mounted. In addition to this, for the laser mount, the physical dimension and other geometric properties were imported through the Lidar-Mount.stl file provided.
+- Development of a URDF model for the LMS SICK 291 LIDAR that includes an approximation for the mass for the LIDAR, its inertial values and also defining and integrating the laser mount on which the LIDAR is mounted. In addition to this, for the laser mount, the physical dimension and other geometric properties were imported through the Lidar-Mount.stl file provided.
 
-- As a part of interfacing and reading the SICK LMS 291 lidar, the tf frame to be referenced for publishing the Laser scan data messages was configured in conjunction with the sicktool-box wrapper that is required to be initialized during the process with an appropriate port and baud rate to be used for this purpose. 
+- As a part of interfacing and reading the SICK LMS 291 LIDAR, the tf frame to be referenced for publishing the Laser scan data messages on the /scan topic was configured in conjunction with the sicktool-box wrapper that is required to be initialized during the process with an appropriate port and baud rate to be used for this purpose. 
 
-- Developed, configured and calibrated an autonomous mapping routine, by leveraging and reusing code developed from previous projects and groups, to map the 8th floor of the Electrical Energy and Resource Center (EERC). The routine performs a random walk to scan the entire floor while simultaneously using rosbag to record the /scan and /tf messages which are later played back for map generation.
+- Developed, configured and calibrated an autonomous mapping routine, by leveraging and reusing code developed from previous projects and groups, to map the 8th floor of the Electrical Energy and Resource Center (EERC) as quickly as possible by avoiding any potential obstacles using the LIDAR scan messages. The routine performs a random walk to scan the entire floor while simultaneously using rosbag to record the /scan and /tf messages which are later played back for map generation.
 
 - Developed a launch file and a python script, again, leveraging work from previous projects and groups to play back the recorded rosbag file and in parallel launch the SLAM gmapping routine through the same launch file to playback the /scan and /tf topics and save the generated map to an appropriate directory.
+
+###  Strategy for Implementation and Approach 
+
+### Contributions and Division of Work
+
+### Challenges Overcomed
+
+### Configuring the workspace and repository for running the project
+### Challenges overcomed and lesson learned
+
+### Setting up the repository and workspace for configuring and running the project
+
