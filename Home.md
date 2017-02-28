@@ -6,8 +6,8 @@
 [Deep Doshi](https://github.com/delvingdeep)  
 
 ### Introduction  
-The code in this repository represents the work that has been accomplished as a part of the EE5900: Introduction to Robotics course's Lab 5: Working the Jackal. The overall objective of this project are as listed in below:
-- Applying the concepts learned from previous projects which heavily involved simulation of ClearPath Jackal in the Gazebo environment for exploring and mapping different worlds.
+The code in this repository represents the work that has been accomplished as a part of the EE5900: Introduction to Robotics course's Lab 5: Working with the Jackal. The overall objective of this project are as listed below:
+- Applying and leveraging the concepts learned from previous projects which heavily involved simulation of ClearPath Jackal in the Gazebo environment for exploring and mapping different worlds.
 
 - Apply these concepts learned on the real world robotic platform - Clear Path Jackal equipped with SICK LMS 291 LIDAR. 
  
