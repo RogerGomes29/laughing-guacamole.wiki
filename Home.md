@@ -5,7 +5,7 @@
 [Sabari Manohar](https://github.com/sManohar201)  
 [Deep Doshi](https://github.com/delvingdeep)  
 
-### Introduction  
+## Introduction  
 The code in this repository represents the work that has been accomplished as a part of the EE5900: Introduction to Robotics course's Lab 5: Working with the Jackal. The overall objective of this project are as listed below:
 - Applying and leveraging the concepts learned from previous projects which heavily involved simulation of ClearPath Jackal in the Gazebo environment for exploring and mapping different worlds.
 
@@ -21,20 +21,20 @@ The action items that were primarily accomplished for this project and which are
 
 - Developed a launch file and a python script, again, leveraging work from previous projects and groups to play back the recorded rosbag file and in parallel launch the SLAM gmapping routine through the same launch file to playback the /scan and /tf topics and save the generated map to an appropriate directory.
 
-###  Strategy for Implementation and Approach 
-##Establishing Communication with Clearpath Jackal
+##  Strategy for Implementation and Approach 
+###Establishing Communication with Clearpath Jackal
 
-##URDF model for SICK 291 LIDAR
+###URDF model for SICK 291 LIDAR
 
-##SICK Toolbox wrapper for integrating SICK LMS 291 LIDAR
+###SICK Toolbox wrapper for integrating SICK LMS 291 LIDAR
 
-##Autonomous Mapping Routine
+###Autonomous Mapping Routine
 
-##SLAM gmapping for Map generation
+###SLAM gmapping for Map generation
 
 ##Contributions and Division of Work
 
-###Challenges faced and lesson learned
+##Challenges faced and lesson learned
 
-###Setting up the repository and workspace for configuring and running the project
+##Setting up the repository and workspace for configuring and running the project
 
