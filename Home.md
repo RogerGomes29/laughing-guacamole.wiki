@@ -22,16 +22,16 @@ The action items that were primarily accomplished for this project and which are
 - Developed a launch file and a python script, again, leveraging work from previous projects and groups to play back the recorded rosbag file and in parallel launch the SLAM gmapping routine through the same launch file to playback the /scan and /tf topics and save the generated map to an appropriate directory.
 
 ##  Strategy for Implementation and Approach 
--###Establishing Communication with Clearpath Jackal
+###Establishing Communication with Clearpath Jackal
 One of the first steps involved in establishing communication with the Jackal, is to point to the ROS master running on the Jackal to run the existing desktop ROS tools like RViz to visualize the laser scan messages received and perceived by the ROS master node on the Jackal. This is done by performing an ssh to the jacakl. But before this is done, the etc/hosts file needs to be edited to have the IP address of the jackal. A remote-jacakl.sh shell script is also run.  
 
--###URDF model for SICK LMS 291 LIDAR
+###URDF model for SICK LMS 291 LIDAR
 
--###SICK Toolbox wrapper for integrating SICK LMS 291 LIDAR
+###SICK Toolbox wrapper for integrating SICK LMS 291 LIDAR
 
--###Autonomous Mapping Routine
+###Autonomous Mapping Routine
 
--###SLAM gmapping for Map generation
+###SLAM gmapping for Map generation
 
 ##Contributions and Division of Work
 
