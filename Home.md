@@ -61,8 +61,12 @@ Several problems were faced when going about with the execution of this project 
 
 - While incorporating the LIDAR definitions and the mounting bracket on the Jackal, problems with its orientation and scaling were faced which were eliminated by adjusting its coordinates relative to the robot.
 
--Another problem with URDF file was that when the xml definition for the URDF was malformed and loaded on the jackal it caused the rosmaster to crash and were unable to connect to jackal's rosmaster instance. Therefore, after making changes on the URDF we were using the URDF check utility available through the URDF tutorials before actually loading it on the jackal. 
+- Another problem with URDF file was that when the xml definition for the URDF was malformed and loaded on the jackal it caused the rosmaster to crash and were unable to connect to jackal's rosmaster instance. Therefore, after making changes on the URDF we were using the URDF check utility available through the URDF tutorials before actually loading it on the jackal. 
 
--While performing the autonomous navigation, 
+- While performing the autonomous navigation, there were locations where the Michigan Tech wi-fi connections were spotty causing us to loose connections. In the cases where the launch file was launched through a normal terminal connection, there were problems with node terminations. Hence, screen command was used to launch a remote terminal in jackal itself for the node to run.
+
 ##Setting up the repository and workspace for configuring and running the project
+ To run the project and to setup the repository perform the below mentioned steps.
 
+1. First the repository will have to be cloned on your local machine using the following command
+`git clone https://github.com/RogerGomes29/laughing-guacamole.git`
