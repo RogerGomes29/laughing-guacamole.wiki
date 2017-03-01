@@ -39,7 +39,7 @@ The autonomous mapping and navigation routine developed to map the 8th floor of 
 While the exploration routine is being performed as described in the section above, a parallel invocation of the rosbag recording is also initiated from the same launch file. The recorded rosbag is saved once the autonomous mapping routine node's timer expires eventually killing the node. The recorded rosbag is played back using another launch file that also launches an instance of gmapping to reproduce the map using the /scan and /tf topics previously logged by the rosbag file. Therefore in this way, we are recreating the map through the recorded rosbag sequnce. The process of map development can also be visualised in real-time using Rviz when the offline playback to recreate the map using gmapping is performed. 
 
 ###6. Recreated Map using gmapping and rosbag playback for the 8th Floor EERCClick here to view 
-click  to view the map
+click [here](https://drive.google.com/file/d/0B11dKmq9KgdfaDNlWnVIWGc1ZU0/view?usp=sharing) to view the map
 ##Contributions and Division of Work
 **Roger Gomes** 
 - Development of the URDF File for LIDAR, LIDAR Mounting bracket definitions
