@@ -40,23 +40,29 @@ While the exploration routine is being performed as described in the section abo
 
 ##Contributions and Division of Work
 **Roger Gomes** 
--Development of the URDF File for LIDAR, LIDAR Mounting bracket definitions
--Development of scripts and playback of recorded rosbag and gmapping to reproduce the map
--Tweaking, modifications and calibration for mapping and navigation routine
--Integration Testing, debugging, Team Management, Task Distribution and Documentation
+- Development of the URDF File for LIDAR, LIDAR Mounting bracket definitions
+- Development of scripts and playback of recorded rosbag and gmapping to reproduce the map
+- Tweaking, modifications and calibration for mapping and navigation routine
+- Integration Testing, debugging, Team Management, Task Distribution and Documentation
 
 **Sabari Manohar**
--Initial development, modification, tweaking and calibration of thresholds for the autonomous navigation and mapping routine
--Development of velocity smoothing functionality to eliminate jerky movements
--Testing and debugging 
+- Initial development, modification, tweaking and calibration of thresholds for the autonomous navigation and mapping routine
+- Development of velocity smoothing functionality to eliminate jerky movements
+- Testing and debugging 
 
 **Deep Doshi**
--SICK Toolbox wrapper integration
--Development of launch files for navigation and replay routines
--Integration Testing for map reproduction, rosbag recording and replay
+- SICK Toolbox wrapper integration
+- Development of launch files for navigation and replay routines
+- Integration Testing for map reproduction, rosbag recording and replay
 
 ##Challenges faced and lesson learned
-Several problems were faced when 
+Several problems were faced when going about with the execution of this project some of them are as listed below:
+- The first and foremost challenge we faced was of connecting our local system with the Jackal Robot. We realised that while running ‘ssh’ remote_jackal.sh script using virtual machine we need to change ROS_IP from WAN to Ethernet to enable bridge connection from the host computer to the VM on which connection to the ROS_MASTER_URI was established.
 
+- While incorporating the LIDAR definitions and the mounting bracket on the Jackal, problems with its orientation and scaling were faced which were eliminated by adjusting its coordinates relative to the robot.
+
+-Another problem with URDF file was that when the xml definition for the URDF was malformed and loaded on the jackal it caused the rosmaster to crash and were unable to connect to jackal's rosmaster instance. Therefore, after making changes on the URDF we were using the URDF check utility available through the URDF tutorials before actually loading it on the jackal. 
+
+-While performing the autonomous navigation, 
 ##Setting up the repository and workspace for configuring and running the project
 
