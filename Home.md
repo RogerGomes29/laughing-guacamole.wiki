@@ -81,5 +81,11 @@ Several problems were faced when going about with the execution of this project 
 5. Once the jackal is restarted we can build the workspace by issuing the following command.
 `cd <directory_name>/laughing-guacamole/catkin_ws/`
 `catkin_make`
+`source devel/setup.bash`
 
-6. 
+6. Once the jackal is setup at a desired location the mapping routine can begin by simply launching the launch issues by the following command
+`roslaunch lab_5_floor_mapper jackal_lidar.launch`
+
+7. To initate the rosbag playback and for the gmapping for map recreation execute the following command once the scanned.bag rosbag is copied from jackal to your local repo's `<your_directory/launghing-guacamole/catkin_ws/src/lab_5_floor_mapper/src/bags/>`
+
+`roslaunch lab_5_floor_mapper replay_map_creater.launch`
