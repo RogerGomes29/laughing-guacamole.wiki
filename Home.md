@@ -70,3 +70,16 @@ Several problems were faced when going about with the execution of this project 
 
 1. First the repository will have to be cloned on your local machine using the following command
 `git clone https://github.com/RogerGomes29/laughing-guacamole.git`
+
+2. The remote ssh file will have to be then run for connecting with Jackal this is available in the cloned repo
+`ssh rsestudent@jackal4`
+
+3. Next, the repo will have to copied to jackal 4, also the SICK urdf file will have to be copied to the jackal 4's home/rsestudent/ directory. Copy of the repo can be done through scp from local to remote machine.
+
+4. Once the SICK.urdf file is copied to the home/rsestudent directory, the jackal will need to be restarted for the URDF file to come to effect.
+
+5. Once the jackal is restarted we can build the workspace by issuing the following command.
+`cd <directory_name>/laughing-guacamole/catkin_ws/`
+`catkin_make`
+
+6. 
