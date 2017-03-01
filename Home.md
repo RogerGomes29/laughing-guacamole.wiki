@@ -36,7 +36,7 @@ The autonomous mapping and navigation routine developed to map the 8th floor of 
 
 
 ###5. SLAM gmapping for Map generation
-While the exploration routine is being performed as described in the section above, a parallel invocation of the rosbag recording is also initiated from the same launch file. The recorded rosbag is saved once the autonomous mapping routine node's timer expires eventually killing the node. The recorded rosbag is played back using another launch file that also launches an instance of gmapping to reproduce the map using the /scan and /tf topics previously logged by the rosbag file. 
+While the exploration routine is being performed as described in the section above, a parallel invocation of the rosbag recording is also initiated from the same launch file. The recorded rosbag is saved once the autonomous mapping routine node's timer expires eventually killing the node. The recorded rosbag is played back using another launch file that also launches an instance of gmapping to reproduce the map using the /scan and /tf topics previously logged by the rosbag file. Therefore in this way, we are recreating the map through the recorded rosbag sequnce. The process of map development can also be visualised in real-time using Rviz when the offline playback to recreate the map using gmapping is performed. 
 
 ##Contributions and Division of Work
 
