@@ -23,13 +23,16 @@ The action items that were primarily accomplished for this project and which are
 
 ##  Strategy for Implementation and Approach 
 ###1. Establishing Communication with Clearpath Jackal
-One of the first steps involved in establishing communication with the Jackal, is to point to the ROS master running on the Jackal to run the existing desktop ROS tools like RViz to visualize the laser scan messages received and perceived by the ROS master node on the Jackal. This is done by performing an ssh to the jacakl. But before this is done, the etc/hosts file needs to be edited to have the IP address of the jackal. A remote-jacakl.sh shell script is also run.  
+One of the first steps involved in establishing communication with the Jackal is to point to the ROS master running on the Jackal to run the nodes or any other program on the Jackal. Existing desktop ROS tools like RViz etc. to visualise the laser scan messages received and perceived by the ROS master node on the Jackal can also be used when the nodes execute on the Jackal. The Michigan Tech Jackals are registered on the MichiganTechOpen wireless network. They are reachable if you are on a Michigan Tech network (or connected via VPN). To connect to the jackal, an ssh to the jackal is performed. But before this is done, the etc/hosts file needs to be edited to have the IP address of the jackal. A remote-jacakl.sh shell script is run for connecting and communicating with Jackal for this purpose. This script basically bears the ROS _MASTER_URI and the ROS_IP config connection details.
 
 ###2. URDF model for SICK LMS 291 LIDAR
+The SICK LMS 291 LIDAR was incorporated in this project by defining a URDF file that contained a definition of its geometry, mass and interial values. The laser mount on which the LIDAr was mounted was also defined. The laser mount's geometry was defined with the help of an .stl file that was referenced in the URDF file. In addition to this, joint were also defined in this file which specified which component is mounted on what relative to the front-mount on the jackal.
 
 ###3. SICK Toolbox wrapper for integrating SICK LMS 291 LIDAR
+The SICK toolbox wrapper was used for initializing and integrating the SICK LMS 291 LIDAR. The jackal_lidar.launch file has the definition for invoking the toolbox wrapper with argument parameters of port and baud rate with which it should initialize its operation.
 
 ###4. Autonomous Mapping Routine
+
 
 ###5. SLAM gmapping for Map generation
 
