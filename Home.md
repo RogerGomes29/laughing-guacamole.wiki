@@ -40,7 +40,7 @@ While the exploration routine is being performed as described in the section abo
 
 ###6. Recreated Map using gmapping and rosbag playback for the 8th Floor EERCClick here to view 
 click [here](https://drive.google.com/file/d/0B11dKmq9KgdfaDNlWnVIWGc1ZU0/view?usp=sharing) to view the map
-![Map](https://drive.google.com/open?id=0B11dKmq9KgdfaDNlWnVIWGc1ZU0)
+
 ##Contributions and Division of Work
 **Roger Gomes** 
 - Development of the URDF File for LIDAR, LIDAR Mounting bracket definitions
