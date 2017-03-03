@@ -83,7 +83,6 @@ Several problems were faced when going about with the execution of this project 
 
 5. Once the jackal is restarted we can build the workspace by issuing the following command.
 `cd <directory_name>/laughing-guacamole/catkin_ws/`
-
 `catkin_make`
 `source devel/setup.bash`
 
